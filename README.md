@@ -134,6 +134,6 @@ Python, pandas, NumPy, yfinance, matplotlib, statsmodels, scikit-learn, Jupyter.
 
 ## Author
 
-Yash Bhangale 
-LinkedIn = https://www.linkedin.com/in/yash-bhangale-6a2558314/  
+Yash Bhangale <br>
+LinkedIn = https://www.linkedin.com/in/yash-bhangale-6a2558314/ <br>
 GitHub = https://github.com/YashBhangale216
